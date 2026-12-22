@@ -1,0 +1,49 @@
+{
+  "name": "tiny-planet",
+  "version": "0.1.0",
+  "description": "Type a name, get its planet. A little world made from any word, that you can turn, share and download as a 3D model.",
+  "type": "module",
+  "exports": {
+    ".": "./src/planet.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json",
+    "start": "npx --yes serve ."
+  },
+  "keywords": [
+    "threejs",
+    "procedural-generation",
+    "generative-art",
+    "webgl",
+    "low-poly",
+    "glb",
+    "3d"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/tiny-planet.git"
+  },
+  "bugs": "https://github.com/waji200/tiny-planet/issues",
+  "homepage": "https://waji200.github.io/tiny-planet/",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0",
+    "three": "^0.188.0",
+    "@types/three": "^0.188.0"
+  },
+  "peerDependencies": {
+    "three": ">=0.160"
+  }
+}

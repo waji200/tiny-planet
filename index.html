@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>tiny-planet: type a name, get its planet</title>
+  <meta name="description" content="A little world made from any name. Turn it, share it, download it as a 3D model.">
+  <meta property="og:title" content="tiny-planet: type a name, get its planet">
+  <meta property="og:image" content="https://waji200.github.io/tiny-planet/assets/planets.png">
+  <link rel="stylesheet" href="src/page.css">
+  <script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.188.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.188.0/examples/jsm/" } }</script>
+</head>
+<body>
+  <canvas id="view" role="img" aria-label="A little planet"></canvas>
+  <main>
+    <label class="hidden" for="name">A name for the planet</label>
+    <input id="name" maxlength="40" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="type a name" enterkeyhint="done">
+    <p id="facts" aria-live="polite"></p>
+    <div class="buttons">
+      <button id="link" type="button">Copy link</button>
+      <button id="picture" type="button">Save picture</button>
+      <button id="model" type="button">Save 3D model</button>
+    </div>
+  </main>
+  <a class="source" href="https://github.com/waji200/tiny-planet">How it works</a>
+  <script type="module" src="src/page.js"></script>
+</body>
+</html>

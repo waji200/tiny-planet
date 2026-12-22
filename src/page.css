@@ -1,0 +1,19 @@
+:root { --sky: #f7d9b0; --ink: #26323b; font: 16px/1.5 ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", Quicksand, Nunito, system-ui, sans-serif; }
+:root.dark { --ink: #fdf1e2; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; overflow: hidden; color: var(--ink); background: var(--sky); transition: background .6s; }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+canvas:active { cursor: grabbing; }
+main { position: fixed; left: 0; right: 0; bottom: max(26px, env(safe-area-inset-bottom)); display: grid; justify-items: center; pointer-events: none; }
+main > * { pointer-events: auto; }
+#name { width: min(92vw, 900px); padding: 0; border: 0; outline: 0; background: none; color: inherit; caret-color: currentColor; font-family: inherit; font-weight: 800; font-size: clamp(40px, 9vw, 92px); line-height: 1.12; letter-spacing: -.035em; text-align: center; }
+#name::placeholder { color: inherit; opacity: .35; }
+#name:focus-visible { text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 10px; }
+#facts { margin: 8px 20px 16px; max-width: 46ch; text-align: center; font-weight: 550; text-wrap: balance; }
+.buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+button { min-height: 44px; padding: 0 18px; border: 0; border-radius: 22px; background: var(--ink); color: var(--sky); font-family: inherit; font-weight: 650; font-size: 15px; line-height: 1; cursor: pointer; transition: background .6s; }
+button:hover { opacity: .86; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.source { position: fixed; top: 20px; right: 24px; color: inherit; font-size: 14px; font-weight: 600; }
+.hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
